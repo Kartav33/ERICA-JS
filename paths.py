@@ -7,7 +7,7 @@ WORKSPACE = Path(os.environ.get("ERICA_WORKSPACE", "/obs/kkesri"))
 # Data hierarchy
 DATA_ROOT = WORKSPACE / "data_and_outputs"
 INPUT_DATA = DATA_ROOT / "spacecraft_and_model"
-OUTPUTS = DATA_ROOT / "datasets_ERICA-JS"
+OUTPUTS = DATA_ROOT / "outputs_ERICA-JS"
 EPHEM = DATA_ROOT / "ephem"
 
 MMESH = INPUT_DATA / "MMESH_data"
